@@ -13,11 +13,10 @@ You have to convert the file to png (best compromise for color palette and trans
   - open it with a text editor
   - change the width and height to the desired size
   - save
-- go to `https://svgtopng.com/`
-- choose the badge on your disk
-- click `convert`
-- click `save`
-- your now have a png that you can use on tumblr
+- go to `https://www.svgviewer.dev/svg-to-png`
+- clic `upload` to choose the badge on your disk
+- click `download png` to save the png
+- you now have a png that you can use on tumblr
 
 ## Make your own badge
 
